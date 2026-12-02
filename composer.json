@@ -1,0 +1,16 @@
+{
+  "name": "veerswap/yii2-address-validator",
+  "description": "Zero-dependency Yii2 validator for multi-chain cryptocurrency addresses and Memo/Destination Tag rules.",
+  "type": "yii2-extension",
+  "license": "MIT",
+  "homepage": "https://veerswap.com/",
+  "require": {
+    "php": ">=8.0",
+    "yiisoft/yii2": "~2.0.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "veerswap\\addressvalidator\\": "src/"
+    }
+  }
+}
